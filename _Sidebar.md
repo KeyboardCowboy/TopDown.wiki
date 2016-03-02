@@ -1,8 +1,8 @@
 # FIFA Confederations
 1. [CONCACAF](1-CONCACAF)
-  1. [USA](1-CONCACAF__1-USA)
-  1. [Canada](1-CONCACAF__Canada)
-  1. [Mexico](1-CONCACAF__Mexico)
+  1. [USA](1-CONCACAF--1-USA)
+  1. [Canada](1-CONCACAF--Canada)
+  1. [Mexico](1-CONCACAF--Mexico)
 1. [CONMEBOL](2.CONMEBOL)
 1. [UEFA](3.      UEFA)
 1. [5 CAF](5 CAF)
