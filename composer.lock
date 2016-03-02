@@ -1,0 +1,52 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#composer-lock-the-lock-file",
+        "This file is @generated automatically"
+    ],
+    "hash": "12361ee590649c0f43bf785714801a0e",
+    "content-hash": "97f15052d36543bc3cc1ed077279ebcd",
+    "packages": [
+        {
+            "name": "keyboardcowboy/topdown",
+            "version": "dev-master",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/KeyboardCowboy/TopDown.git",
+                "reference": "564d5f68bcea1f8b536a8d9c9e1e19cf793d3908"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/KeyboardCowboy/TopDown/zipball/564d5f68bcea1f8b536a8d9c9e1e19cf793d3908",
+                "reference": "564d5f68bcea1f8b536a8d9c9e1e19cf793d3908",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=5.5.0"
+            },
+            "type": "library",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0+"
+            ],
+            "authors": [
+                {
+                    "name": "KeyboardCowboy",
+                    "email": "chris@lullabot.com"
+                }
+            ],
+            "description": "Markdown Table of Contents Generator",
+            "time": "2016-03-01 23:18:43"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {
+        "keyboardcowboy/topdown": 20
+    },
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": [],
+    "platform-dev": []
+}
