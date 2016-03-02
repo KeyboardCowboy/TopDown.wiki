@@ -1,5 +1,4 @@
 # FIFA Confederations
-1. [Home](0. Home)
 1. [CONCACAF](1-CONCACAF)
   1. [USA](1-CONCACAF__1-USA)
   1. [Canada](1-CONCACAF__Canada)
